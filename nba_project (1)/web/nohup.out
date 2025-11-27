@@ -1,0 +1,45 @@
+127.0.0.1 - - [26/Nov/2025 23:59:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:16] "GET /dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:16] "GET /styles/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:17] "GET /api.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:17] "GET /components/table.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:17] "GET /components/filters.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:17] "GET /components/charts.js HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:17] "GET /outputs/value_today.json HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2025 23:59:17] "GET /favicon.ico HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/codespace/.python/current/lib/python3.12/http/server.py", line 1314, in <module>
+    test(
+  File "/home/codespace/.python/current/lib/python3.12/http/server.py", line 1261, in test
+    with ServerClass(addr, HandlerClass) as httpd:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "/home/codespace/.python/current/lib/python3.12/http/server.py", line 1308, in server_bind
+    return super().server_bind()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.12/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/home/codespace/.python/current/lib/python3.12/socketserver.py", line 473, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+127.0.0.1 - - [27/Nov/2025 00:05:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /styles/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /api.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /components/charts.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /components/table.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /components/filters.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /outputs/value_today.json HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:05:30] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:06] "GET /styles/main.css HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:06] "GET /dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:06] "GET /components/filters.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:06] "GET /api.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:06] "GET /components/charts.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:06] "GET /components/table.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:07] "GET /outputs/value_today.json HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2025 00:09:07] "GET /favicon.ico HTTP/1.1" 200 -
